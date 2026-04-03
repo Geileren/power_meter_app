@@ -1,17 +1,30 @@
 # power_meter_app
 
-A new Flutter project.
+A modern Flutter application designed to monitor, record, and visualize power meter data in real-time.
+
+## Features
+
+- **BLE Connectivity**: Seamlessly connect to power meter hardware using `flutter_blue_plus`.
+- **Live Charts**: Visualize power consumption trends with interactive graphs powered by `fl_chart`.
+- **Cross-Platform**: Built to run on Android, iOS, Web, and Desktop (Windows/Linux/macOS).
+- **Permission Management**: Integrated handling for Bluetooth and Location requirements.
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+1.  **Install Flutter**: Ensure you have the Flutter SDK installed on your machine.
+2.  **Fetch Dependencies**:
+    ```bash
+    flutter pub get
+    ```
+3.  **Run the Application**:
+    ```bash
+    flutter run
+    ```
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Todo
+ - Persistant ride data (save on disk to handle crashes and poweroff)
+ - Persistant settings data
+ - GPS measurement
+ - speed measurement/calculation
+ - distance measurement/calculation
+ - update dashboard with new datapoints
